@@ -60,10 +60,7 @@ export default function Login({ navigation }) {
           </View>
 
           {/* Bienvenida */}
-          <Text style={styles.kicker}>BIENVENIDO DE NUEVO</Text>
           <Text style={styles.title}>Iniciar sesión</Text>
-          <Text style={styles.subtitle}>Portal Móvil de Estudiantes</Text>
-
           {errorMsg ? (
             <View style={styles.errorBox}>
               <Ionicons name="alert-circle" size={18} color="#B91C1C" />
@@ -128,11 +125,6 @@ export default function Login({ navigation }) {
               ¿No tienes cuenta? <Text style={styles.registerBold}>Regístrate</Text>
             </Text>
           </Pressable>
-
-          {/* Pie de tarjeta */}
-          <Text style={styles.footerNote}>
-            Acceso exclusivo para estudiantes universitarios
-          </Text>
         </View>
       </ScrollView>
     </KeyboardAvoidingView>
@@ -188,23 +180,10 @@ const styles = StyleSheet.create({
     letterSpacing: 1.8,
     marginTop: 2,
   },
-  kicker: {
-    fontSize: 10,
-    fontWeight: '800',
-    color: '#B91C1C',
-    letterSpacing: 1.2,
-    marginBottom: 4,
-  },
   title: {
     fontSize: 28,
     fontWeight: '800',
     color: '#111827',
-  },
-  subtitle: {
-    fontSize: 13,
-    color: '#6B7280',
-    marginTop: 4,
-    marginBottom: 22,
   },
   errorBox: {
     flexDirection: 'row',
@@ -296,11 +275,5 @@ const styles = StyleSheet.create({
   },
   registerBold: {
     fontWeight: '800',
-  },
-  footerNote: {
-    marginTop: 26,
-    textAlign: 'center',
-    fontSize: 10,
-    color: '#9CA3AF',
   },
 });

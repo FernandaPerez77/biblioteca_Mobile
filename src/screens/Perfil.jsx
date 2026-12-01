@@ -18,7 +18,6 @@ export default function Perfil() {
         </View>
       </View>
 
-      <Text style={styles.kicker}>CREDENCIAL DIGITAL</Text>
       <Text style={styles.heroTitle}>
         Mi <Text style={styles.heroAccent}>perfil.</Text>
       </Text>
@@ -54,23 +53,119 @@ export default function Perfil() {
 }
 
 const styles = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: '#FAFAFA' },
-  content: { paddingHorizontal: 20, paddingTop: 48, paddingBottom: 100 },
-  brandRow: { flexDirection: 'row', alignItems: 'center', gap: 10, marginBottom: 24 },
-  logoBox: { width: 42, height: 42, borderRadius: 12, backgroundColor: '#B91C1C', justifyContent: 'center', alignItems: 'center' },
-  brandTitle: { fontSize: 16, fontWeight: '800', color: '#111827' },
-  brandSub: { fontSize: 8, fontWeight: '700', color: '#6B7280', letterSpacing: 1.8 },
-  kicker: { fontSize: 10, fontWeight: '800', color: '#B91C1C', letterSpacing: 1.4, marginBottom: 6 },
-  heroTitle: { fontSize: 30, fontWeight: '800', color: '#111827', marginBottom: 20 },
-  heroAccent: { color: '#B91C1C' },
-  card: { backgroundColor: '#FFFFFF', borderRadius: 28, padding: 24, alignItems: 'center', borderWidth: 1, borderColor: '#F3F4F6', elevation: 2 },
-  avatar: { width: 64, height: 64, borderRadius: 32, backgroundColor: '#FEF2F2', justifyContent: 'center', alignItems: 'center', marginBottom: 12 },
-  name: { fontSize: 20, fontWeight: '800', color: '#111827', textAlign: 'center' },
-  rolePill: { backgroundColor: '#FEF2F2', paddingHorizontal: 12, paddingVertical: 4, borderRadius: 999, marginTop: 6 },
-  roleTxt: { fontSize: 10, fontWeight: '800', color: '#B91C1C', letterSpacing: 1 },
-  infoBox: { width: '100%', backgroundColor: '#FAFAFA', padding: 16, borderRadius: 18, marginTop: 20, marginBottom: 24 },
-  label: { fontSize: 10, fontWeight: '800', color: '#9CA3AF', letterSpacing: 1 },
-  value: { fontSize: 14, fontWeight: '700', color: '#111827', marginTop: 3 },
-  logoutBtn: { flexDirection: 'row', width: '100%', backgroundColor: '#B91C1C', paddingVertical: 15, borderRadius: 999, justifyContent: 'center', alignItems: 'center', gap: 8 },
-  logoutTxt: { color: '#FFFFFF', fontWeight: '700', fontSize: 14 },
+  screen: {
+    flex: 1,
+    backgroundColor: '#FAFAFA',
+  },
+  content: {
+    paddingHorizontal: 20,
+    paddingTop: 48,
+    paddingBottom: 100,
+  },
+  brandRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    marginBottom: 24,
+  },
+  logoBox: {
+    width: 42,
+    height: 42,
+    borderRadius: 12,
+    backgroundColor: '#B91C1C',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  brandTitle: {
+    fontSize: 16,
+    fontWeight: '800',
+    color: '#111827',
+  },
+  brandSub: {
+    fontSize: 8,
+    fontWeight: '700',
+    color: '#6B7280',
+    letterSpacing: 1.8,
+  },
+  heroTitle: {
+    fontSize: 30,
+    fontWeight: '800',
+    color: '#111827',
+    marginBottom: 20,
+  },
+  heroAccent: {
+    color: '#B91C1C',
+  },
+  card: {
+    backgroundColor: '#FFFFFF',
+    borderRadius: 28,
+    padding: 24,
+    alignItems: 'center',
+    borderWidth: 1,
+    borderColor: '#F3F4F6',
+    elevation: 2,
+  },
+  avatar: {
+    width: 64,
+    height: 64,
+    borderRadius: 32,
+    backgroundColor: '#FEF2F2',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: 12,
+  },
+  name: {
+    fontSize: 20,
+    fontWeight: '800',
+    color: '#111827',
+    textAlign: 'center',
+  },
+  rolePill: {
+    backgroundColor: '#FEF2F2',
+    paddingHorizontal: 12,
+    paddingVertical: 4,
+    borderRadius: 999,
+    marginTop: 6,
+  },
+  roleTxt: {
+    fontSize: 10,
+    fontWeight: '800',
+    color: '#B91C1C',
+    letterSpacing: 1,
+  },
+  infoBox: {
+    width: '100%',
+    backgroundColor: '#FAFAFA',
+    padding: 16,
+    borderRadius: 18,
+    marginTop: 20,
+    marginBottom: 24,
+  },
+  label: {
+    fontSize: 10,
+    fontWeight: '800',
+    color: '#9CA3AF',
+    letterSpacing: 1,
+  },
+  value: {
+    fontSize: 14,
+    fontWeight: '700',
+    color: '#111827',
+    marginTop: 3,
+  },
+  logoutBtn: {
+    flexDirection: 'row',
+    width: '100%',
+    backgroundColor: '#B91C1C',
+    paddingVertical: 15,
+    borderRadius: 999,
+    justifyContent: 'center',
+    alignItems: 'center',
+    gap: 8,
+  },
+  logoutTxt: {
+    color: '#FFFFFF',
+    fontWeight: '700',
+    fontSize: 14,
+  },
 });
