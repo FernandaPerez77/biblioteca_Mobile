@@ -57,7 +57,7 @@ export default function Register({ navigation }) {
   const fields = [
     { key: 'nombre', label: 'Nombre completo', placeholder: 'Nombre y apellidos' },
     { key: 'matricula', label: 'Matrícula', placeholder: '202500001', autoCap: 'characters' },
-    { key: 'email', label: 'E-mail institucional', placeholder: 'nombre@universidad.edu', kb: 'email-address', autoCap: 'none' },
+    { key: 'email', label: 'Correo institucional', placeholder: 'nombre@universidad.edu', kb: 'email-address', autoCap: 'none' },
     { key: 'password', label: 'Contraseña', placeholder: 'Crea una contraseña', secure: true },
     { key: 'confirm', label: 'Confirmar contraseña', placeholder: 'Repite tu contraseña', secure: true },
   ];
@@ -76,10 +76,7 @@ export default function Register({ navigation }) {
             </View>
           </View>
 
-          <Text style={styles.kicker}>NUEVO LECTOR</Text>
           <Text style={styles.title}>Crear una cuenta</Text>
-          <Text style={styles.subtitle}>Completa tus datos para acceder a la biblioteca.</Text>
-
           {errorMsg ? <Text style={styles.errorText}>{errorMsg}</Text> : null}
 
           {fields.map((f) => (
@@ -124,23 +121,104 @@ export default function Register({ navigation }) {
 }
 
 const styles = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: '#F3F4F6' },
-  scroll: { flexGrow: 1, justifyContent: 'center', padding: 20 },
-  card: { backgroundColor: '#FFFFFF', borderRadius: 32, padding: 24, elevation: 4 },
-  brandRow: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 22 },
-  logoBox: { width: 44, height: 44, borderRadius: 12, backgroundColor: '#B91C1C', justifyContent: 'center', alignItems: 'center' },
-  brandTitle: { fontSize: 17, fontWeight: '800', color: '#111827' },
-  brandSub: { fontSize: 9, fontWeight: '700', color: '#6B7280', letterSpacing: 1.8 },
-  kicker: { fontSize: 10, fontWeight: '800', color: '#B91C1C', letterSpacing: 1.2, marginBottom: 4 },
-  title: { fontSize: 26, fontWeight: '800', color: '#111827' },
-  subtitle: { fontSize: 12, color: '#6B7280', marginTop: 4, marginBottom: 16 },
-  errorText: { backgroundColor: '#FEF2F2', color: '#B91C1C', padding: 10, borderRadius: 12, fontSize: 12, marginBottom: 10 },
-  label: { fontSize: 11, fontWeight: '700', color: '#374151', marginBottom: 6, marginTop: 6 },
-  pillInput: { backgroundColor: '#F3F4F6', borderWidth: 1, borderColor: '#E5E7EB', borderRadius: 999, paddingHorizontal: 18, paddingVertical: 12, fontSize: 13, color: '#111827', marginBottom: 6 },
-  pillButton: { backgroundColor: '#B91C1C', borderRadius: 999, paddingVertical: 15, alignItems: 'center', marginTop: 18 },
-  btnContent: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  btnText: { color: '#FFFFFF', fontSize: 14, fontWeight: '700' },
-  loginLink: { marginTop: 14, alignItems: 'center' },
-  loginText: { fontSize: 12, color: '#6B7280' },
-  loginBold: { color: '#B91C1C', fontWeight: '700' },
+  screen: { 
+    flex: 1, 
+    backgroundColor: '#F3F4F6' 
+  },
+  scroll: { 
+    flexGrow: 1, 
+    justifyContent: 'center', 
+    padding: 20 
+  },
+  card: { 
+    backgroundColor: '#FFFFFF', 
+    borderRadius: 32, 
+    padding: 24, 
+    elevation: 4 
+  },
+  brandRow: { 
+    flexDirection: 'row', 
+    alignItems: 'center', 
+    gap: 12, 
+    marginBottom: 22 
+  },
+  logoBox: { 
+    width: 44, 
+    height: 44, 
+    borderRadius: 12, 
+    backgroundColor: '#B91C1C', 
+    justifyContent: 'center', 
+    alignItems: 'center' 
+  },
+  brandTitle: { 
+    fontSize: 17, 
+    fontWeight: '800', 
+    color: '#111827' 
+  },
+  brandSub: { 
+    fontSize: 9, 
+    fontWeight: '700', 
+    color: '#6B7280', 
+    letterSpacing: 1.8 
+  },
+  title: { 
+    fontSize: 26, 
+    fontWeight: '800', 
+    color: '#111827' 
+  },
+  errorText: { 
+    backgroundColor: '#FEF2F2', 
+    color: '#B91C1C', 
+    padding: 10, 
+    borderRadius: 12, 
+    fontSize: 12, 
+    marginBottom: 10 
+  },
+  label: { 
+    fontSize: 11, 
+    fontWeight: '700', 
+    color: '#374151', 
+    marginBottom: 6, 
+    marginTop: 6 
+  },
+  pillInput: { 
+    backgroundColor: '#F3F4F6', 
+    borderWidth: 1, 
+    borderColor: '#E5E7EB', 
+    borderRadius: 999, 
+    paddingHorizontal: 18, 
+    paddingVertical: 12, 
+    fontSize: 13, 
+    color: '#111827', 
+    marginBottom: 6 
+  },
+  pillButton: { 
+    backgroundColor: '#B91C1C', 
+    borderRadius: 999, 
+    paddingVertical: 15, 
+    alignItems: 'center', 
+    marginTop: 18 
+  },
+  btnContent: { 
+    flexDirection: 'row',
+    alignItems: 'center', 
+    gap: 8 
+  },
+  btnText: { 
+    color: '#FFFFFF', 
+    fontSize: 14, 
+    fontWeight: '700' 
+  },
+  loginLink: { 
+    marginTop: 14, 
+    alignItems: 'center' 
+  },
+  loginText: { 
+    fontSize: 12, 
+    color: '#6B7280' 
+  },
+  loginBold: { 
+    color: '#B91C1C', 
+    fontWeight: '700' 
+  },
 });
