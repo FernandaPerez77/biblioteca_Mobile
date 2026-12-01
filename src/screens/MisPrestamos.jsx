@@ -39,11 +39,9 @@ export default function MisPrestamos() {
         </View>
       </View>
 
-      <Text style={styles.kicker}>HISTORIAL DE LECTURA</Text>
       <Text style={styles.heroTitle}>
         Mis <Text style={styles.heroAccent}>préstamos.</Text>
       </Text>
-      <Text style={styles.heroSub}>Consulta el estado y fechas de tus libros solicitados.</Text>
     </View>
   );
 
@@ -91,28 +89,116 @@ export default function MisPrestamos() {
 }
 
 const styles = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: '#FAFAFA' },
-  listContent: { paddingHorizontal: 20, paddingTop: 48, paddingBottom: 100 },
-  brandRow: { flexDirection: 'row', alignItems: 'center', gap: 10, marginBottom: 24 },
-  logoBox: { width: 42, height: 42, borderRadius: 12, backgroundColor: '#B91C1C', justifyContent: 'center', alignItems: 'center' },
-  brandTitle: { fontSize: 16, fontWeight: '800', color: '#111827' },
-  brandSub: { fontSize: 8, fontWeight: '700', color: '#6B7280', letterSpacing: 1.8 },
-  kicker: { fontSize: 10, fontWeight: '800', color: '#B91C1C', letterSpacing: 1.4, marginBottom: 6 },
-  heroTitle: { fontSize: 30, fontWeight: '800', color: '#111827', lineHeight: 35 },
-  heroAccent: { color: '#B91C1C' },
-  heroSub: { fontSize: 13, color: '#6B7280', marginTop: 8, marginBottom: 20 },
-  card: { backgroundColor: '#FFFFFF', borderRadius: 24, padding: 18, marginBottom: 14, borderWidth: 1, borderColor: '#F3F4F6', elevation: 2 },
-  row: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10 },
-  badge: { paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999 },
-  badgeActive: { backgroundColor: '#FEF2F2' },
-  badgeOk: { backgroundColor: '#DCFCE7' },
-  badgeTxt: { fontSize: 10, fontWeight: '800', letterSpacing: 0.6 },
-  badgeTxtActive: { color: '#B91C1C' },
-  badgeTxtOk: { color: '#15803D' },
-  dateTag: { fontSize: 11, color: '#9CA3AF', fontWeight: '600' },
-  book: { fontSize: 16, fontWeight: '800', color: '#111827', marginBottom: 12 },
-  datesBox: { flexDirection: 'row', justifyContent: 'space-between', backgroundColor: '#FAFAFA', padding: 12, borderRadius: 14 },
-  meta: { fontSize: 12, color: '#6B7280' },
-  metaBold: { color: '#111827', fontWeight: '700' },
-  empty: { textAlign: 'center', color: '#6B7280', marginTop: 40, fontSize: 13 },
+  screen: {
+    flex: 1,
+    backgroundColor: '#FAFAFA',
+  },
+  listContent: {
+    paddingHorizontal: 20,
+    paddingTop: 48,
+    paddingBottom: 100,
+  },
+  brandRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    marginBottom: 24,
+  },
+  logoBox: {
+    width: 42,
+    height: 42,
+    borderRadius: 12,
+    backgroundColor: '#B91C1C',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  brandTitle: {
+    fontSize: 16,
+    fontWeight: '800',
+    color: '#111827',
+  },
+  brandSub: {
+    fontSize: 8,
+    fontWeight: '700',
+    color: '#6B7280',
+    letterSpacing: 1.8,
+  },
+  heroTitle: {
+    fontSize: 30,
+    fontWeight: '800',
+    color: '#111827',
+    lineHeight: 35,
+  },
+  heroAccent: {
+    color: '#B91C1C',
+  },
+  card: {
+    backgroundColor: '#FFFFFF',
+    borderRadius: 24,
+    padding: 18,
+    marginBottom: 14,
+    borderWidth: 1,
+    borderColor: '#F3F4F6',
+    elevation: 2,
+  },
+  row: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 10,
+  },
+  badge: {
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+    borderRadius: 999,
+  },
+  badgeActive: {
+    backgroundColor: '#FEF2F2',
+  },
+  badgeOk: {
+    backgroundColor: '#DCFCE7',
+  },
+  badgeTxt: {
+    fontSize: 10,
+    fontWeight: '800',
+    letterSpacing: 0.6,
+  },
+  badgeTxtActive: {
+    color: '#B91C1C',
+  },
+  badgeTxtOk: {
+    color: '#15803D',
+  },
+  dateTag: {
+    fontSize: 11,
+    color: '#9CA3AF',
+    fontWeight: '600',
+  },
+  book: {
+    fontSize: 16,
+    fontWeight: '800',
+    color: '#111827',
+    marginBottom: 12,
+  },
+  datesBox: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    backgroundColor: '#FAFAFA',
+    padding: 12,
+    borderRadius: 14,
+  },
+  meta: {
+    fontSize: 12,
+    color: '#6B7280',
+  },
+  metaBold: {
+    color: '#111827',
+    fontWeight: '700',
+  },
+  empty: {
+    textAlign: 'center',
+    color: '#6B7280',
+    marginTop: 40,
+    fontSize: 13,
+  },
 });
