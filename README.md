@@ -22,3 +22,8 @@ src/
 ├── screens/         # Pantallas (Login, Register, Catalogo, MisPrestamos, Perfil)
 ├── services/         # Cliente HTTP genérico (apiFetch)
 └── utils/           # Paleta de colores y constantes de diseño (theme.js)
+## Compilación Local del APK
+```bash
+npm install
+npx expo prebuild --platform android --clean
+cd android && ./gradlew assembleRelease
